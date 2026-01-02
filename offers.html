@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Offers — GreenGold Credit</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">GG</span>
+        <span class="brand-name">GreenGold Credit</span>
+      </a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report</a>
+        <a class="active" href="offers.html">Offers</a>
+        <a href="learn.html">Learn</a>
+        <a class="btn btn-ghost" href="login.html">Log Out</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="report.html">Report</a>
+      <a class="active" href="offers.html">Offers</a>
+      <a href="learn.html">Learn</a>
+      <a href="login.html">Log Out</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <h1>Matched Offers</h1>
+          <p class="muted">Sample offers layout (no real pre-approval).</p>
+        </div>
+        <div class="page-actions">
+          <input class="input" id="offerSearch" placeholder="Search offers (demo)"/>
+        </div>
+      </div>
+
+      <div class="grid-3" id="offersGrid">
+        <div class="card offer" data-name="gold rewards card">
+          <div class="offer-top">
+            <h3>Gold Rewards Card</h3>
+            <span class="chip chip-gold">Top Pick</span>
+          </div>
+          <p class="muted">Cashback + points. Great for building reward history.</p>
+          <ul class="bullets">
+            <li>APR: 18.99%–29.99%</li>
+            <li>Annual Fee: $0</li>
+            <li>Rewards: 2% on select categories</li>
+          </ul>
+          <button class="btn btn-solid btn-full">View Details</button>
+        </div>
+
+        <div class="card offer" data-name="green secure card">
+          <div class="offer-top">
+            <h3>Green Secure Card</h3>
+            <span class="chip">Build Credit</span>
+          </div>
+          <p class="muted">A secured option designed for first-time credit users.</p>
+          <ul class="bullets">
+            <li>Deposit: $200+</li>
+            <li>Reports to bureaus</li>
+            <li>No hidden fees</li>
+          </ul>
+          <button class="btn btn-solid btn-full">View Details</button>
+        </div>
+
+        <div class="card offer" data-name="auto refinance">
+          <div class="offer-top">
+            <h3>Auto Refinance</h3>
+            <span class="chip">Rates</span>
+          </div>
+          <p class="muted">Compare refinance options and reduce your monthly payment.</p>
+          <ul class="bullets">
+            <li>APR: from 5.49%</li>
+            <li>Terms: 24–72 months</li>
+            <li>Quick estimate</li>
+          </ul>
+          <button class="btn btn-solid btn-full">View Details</button>
+        </div>
+      </div>
+
+      <div class="disclaimer small muted mt">
+        Offers shown are examples only.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom small">
+      © <span id="year"></span> GreenGold Credit.
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

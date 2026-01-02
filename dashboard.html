@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard — GreenGold Credit</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">GG</span>
+        <span class="brand-name">GreenGold Credit</span>
+      </a>
+
+      <nav class="nav">
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report</a>
+        <a href="offers.html">Offers</a>
+        <a href="learn.html">Learn</a>
+        <a class="btn btn-ghost" href="login.html">Log Out</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="report.html">Report</a>
+      <a href="offers.html">Offers</a>
+      <a href="learn.html">Learn</a>
+      <a href="login.html">Log Out</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <h1>Welcome back, <span class="gold">Rokito</span></h1>
+          <p class="muted">Here’s your credit snapshot (sample data).</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn btn-ghost" href="report.html">View Full Report</a>
+          <button class="btn btn-solid" id="simulateBtn">Simulate Score Change</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h2>Credit Score</h2>
+            <span class="chip">Updated today</span>
+          </div>
+
+          <div class="score-panel">
+            <div class="score-big" id="scoreValue">742</div>
+            <div class="score-grade" id="scoreGrade">Good</div>
+
+            <div class="score-scale">
+              <div class="scale-row">
+                <span>Poor</span><span>Fair</span><span>Good</span><span>Very Good</span><span>Excellent</span>
+              </div>
+              <div class="scale-bar">
+                <div class="scale-fill" id="scaleFill"></div>
+              </div>
+              <div class="scale-minmax">
+                <span>300</span><span>850</span>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="mini-grid">
+              <div class="mini">
+                <div class="small muted">Last Change</div>
+                <div class="big" id="lastChange">+6</div>
+              </div>
+              <div class="mini">
+                <div class="small muted">Utilization</div>
+                <div class="big">18%</div>
+              </div>
+              <div class="mini">
+                <div class="small muted">On-Time</div>
+                <div class="big">99%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Top Factors</h2>
+            <span class="chip chip-gold">Improve</span>
+          </div>
+
+          <div class="factor">
+            <div class="factor-top">
+              <div>
+                <div class="factor-title">Payment History</div>
+                <div class="small muted">On-time payments</div>
+              </div>
+              <div class="factor-pill ok">Strong</div>
+            </div>
+            <div class="progress"><div class="progress-fill w-92"></div></div>
+          </div>
+
+          <div class="factor">
+            <div class="factor-top">
+              <div>
+                <div class="factor-title">Credit Utilization</div>
+                <div class="small muted">Keep under 30%</div>
+              </div>
+              <div class="factor-pill good">Good</div>
+            </div>
+            <div class="progress"><div class="progress-fill w-68"></div></div>
+          </div>
+
+          <div class="factor">
+            <div class="factor-top">
+              <div>
+                <div class="factor-title">Age of Credit</div>
+                <div class="small muted">Average account age</div>
+              </div>
+              <div class="factor-pill mid">Okay</div>
+            </div>
+            <div class="progress"><div class="progress-fill w-54"></div></div>
+          </div>
+
+          <div class="factor">
+            <div class="factor-top">
+              <div>
+                <div class="factor-title">Recent Inquiries</div>
+                <div class="small muted">Fewer is better</div>
+              </div>
+              <div class="factor-pill warn">Watch</div>
+            </div>
+            <div class="progress"><div class="progress-fill w-36"></div></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="grid-3 mt">
+        <div class="card">
+          <div class="card-head">
+            <h3>Accounts</h3>
+            <span class="chip">12 total</span>
+          </div>
+          <ul class="list">
+            <li><span>Credit Cards</span><strong>6</strong></li>
+            <li><span>Auto Loan</span><strong>1</strong></li>
+            <li><span>Student Loan</span><strong>2</strong></li>
+            <li><span>Other</span><strong>3</strong></li>
+          </ul>
+          <a class="link" href="report.html">See account details →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Alerts</h3>
+            <span class="chip chip-gold">3</span>
+          </div>
+          <div class="alert">
+            <strong>Tip:</strong> Keep utilization under 10% for best results.
+          </div>
+          <div class="alert">
+            <strong>Heads up:</strong> 1 recent hard inquiry in last 3 months.
+          </div>
+          <div class="alert">
+            <strong>Nice:</strong> No late payments reported.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Quick Actions</h3>
+            <span class="chip">Boost</span>
+          </div>
+          <div class="stack">
+            <button class="btn btn-ghost btn-full" id="toggleDark">
+              Toggle Night Mode
+            </button>
+            <a class="btn btn-solid btn-full" href="offers.html">
+              See Matching Offers
+            </a>
+            <a class="btn btn-ghost btn-full" href="learn.html">
+              Learn How Credit Works
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="disclaimer small muted mt">
+        Disclosures: This site is a UI demo. Scores and report data are sample only.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom small">
+      © <span id="year"></span> GreenGold Credit.
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

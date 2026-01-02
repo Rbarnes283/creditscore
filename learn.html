@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learn — GreenGold Credit</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">GG</span>
+        <span class="brand-name">GreenGold Credit</span>
+      </a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report</a>
+        <a href="offers.html">Offers</a>
+        <a class="active" href="learn.html">Learn</a>
+        <a class="btn btn-ghost" href="login.html">Log Out</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="report.html">Report</a>
+      <a href="offers.html">Offers</a>
+      <a class="active" href="learn.html">Learn</a>
+      <a href="login.html">Log Out</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <h1>Learn Credit Basics</h1>
+          <p class="muted">Short guides that look like a modern fintech blog.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h2>What affects your credit score?</h2>
+          <p class="muted">
+            Payment history, utilization, account age, credit mix, and inquiries.
+          </p>
+          <div class="divider"></div>
+          <ul class="bullets">
+            <li><strong>Pay on time</strong> — biggest impact.</li>
+            <li><strong>Keep utilization low</strong> — under 30%, ideally under 10%.</li>
+            <li><strong>Be consistent</strong> — longer history helps.</li>
+          </ul>
+          <a class="link" href="report.html">See it in your report →</a>
+        </article>
+
+        <article class="card">
+          <h2>How to lower credit card utilization</h2>
+          <p class="muted">
+            Simple actions that can improve your score over time.
+          </p>
+          <div class="divider"></div>
+          <ul class="bullets">
+            <li>Make an extra payment before statement date.</li>
+            <li>Request a credit limit increase (if responsible).</li>
+            <li>Spread spending across cards.</li>
+          </ul>
+          <a class="link" href="offers.html">Explore cards →</a>
+        </article>
+      </div>
+
+      <div class="card mt">
+        <div class="card-head">
+          <h2>Credit Improvement Checklist</h2>
+          <span class="chip chip-gold">Demo</span>
+        </div>
+
+        <div class="checklist">
+          <label class="check"><input type="checkbox"> Review report for errors monthly</label>
+          <label class="check"><input type="checkbox"> Keep utilization under 30%</label>
+          <label class="check"><input type="checkbox"> Set autopay for minimum payments</label>
+          <label class="check"><input type="checkbox"> Avoid unnecessary hard inquiries</label>
+          <label class="check"><input type="checkbox"> Build history with consistent on-time payments</label>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom small">
+      © <span id="year"></span> GreenGold Credit.
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

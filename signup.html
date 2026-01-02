@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up — GreenGold Credit</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <main class="auth">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="index.html">
+        <span class="brand-mark">GG</span>
+        <span class="brand-name">GreenGold Credit</span>
+      </a>
+
+      <h1>Create your account</h1>
+      <p class="muted">Demo sign up: takes you to the dashboard.</p>
+
+      <form class="auth-form" onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+        <label class="field">
+          <span>Full Name</span>
+          <input required type="text" placeholder="Rokito Barnes"/>
+        </label>
+
+        <label class="field">
+          <span>Email</span>
+          <input required type="email" placeholder="you@email.com"/>
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input required type="password" placeholder="Create a password"/>
+        </label>
+
+        <button class="btn btn-solid btn-full" type="submit">Create Account</button>
+      </form>
+
+      <p class="small muted">
+        Already have an account? <a class="link" href="login.html">Log in</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

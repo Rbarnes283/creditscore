@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Credit Report — GreenGold Credit</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">GG</span>
+        <span class="brand-name">GreenGold Credit</span>
+      </a>
+      <nav class="nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a class="active" href="report.html">Report</a>
+        <a href="offers.html">Offers</a>
+        <a href="learn.html">Learn</a>
+        <a class="btn btn-ghost" href="login.html">Log Out</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="report.html">Report</a>
+      <a href="offers.html">Offers</a>
+      <a href="learn.html">Learn</a>
+      <a href="login.html">Log Out</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-head">
+        <div>
+          <h1>Credit Report</h1>
+          <p class="muted">Organized sections like a real credit report (sample data).</p>
+        </div>
+        <div class="page-actions">
+          <a class="btn btn-ghost" href="dashboard.html">Back to Dashboard</a>
+          <button class="btn btn-solid" id="downloadBtn">Download PDF (Demo)</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h2>Accounts</h2>
+            <span class="chip">12</span>
+          </div>
+
+          <div class="table">
+            <div class="trow thead">
+              <div>Creditor</div>
+              <div>Status</div>
+              <div>Balance</div>
+              <div>Limit</div>
+            </div>
+
+            <div class="trow">
+              <div><strong>GoldLine Card</strong><div class="small muted">Revolving</div></div>
+              <div><span class="status ok">Open</span></div>
+              <div>$1,120</div>
+              <div>$6,000</div>
+            </div>
+
+            <div class="trow">
+              <div><strong>Green Auto Finance</strong><div class="small muted">Installment</div></div>
+              <div><span class="status ok">Current</span></div>
+              <div>$8,420</div>
+              <div class="muted">—</div>
+            </div>
+
+            <div class="trow">
+              <div><strong>StudentAid Servicer</strong><div class="small muted">Installment</div></div>
+              <div><span class="status mid">Deferred</span></div>
+              <div>$11,300</div>
+              <div class="muted">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Inquiries</h2>
+            <span class="chip chip-gold">2</span>
+          </div>
+
+          <ul class="list">
+            <li><span>GreenGold Prequal</span><strong>Soft</strong></li>
+            <li><span>Auto Rate Check</span><strong>Hard</strong></li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <div class="card-head">
+            <h2>Public Records</h2>
+            <span class="chip">0</span>
+          </div>
+          <p class="muted">No public records found (sample).</p>
+        </div>
+      </div>
+
+      <div class="grid-2 mt">
+        <div class="card">
+          <div class="card-head">
+            <h2>Payment History</h2>
+            <span class="chip">Last 24 months</span>
+          </div>
+
+          <div class="history">
+            <div class="history-row">
+              <span class="dot ok"></span>
+              <div>
+                <strong>On-time payments</strong>
+                <div class="small muted">24/24 months</div>
+              </div>
+            </div>
+            <div class="history-row">
+              <span class="dot mid"></span>
+              <div>
+                <strong>1 account deferred</strong>
+                <div class="small muted">Student loan in deferment</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Disputes (Demo)</h2>
+            <span class="chip chip-gold">Tools</span>
+          </div>
+
+          <p class="muted">This is where you’d start a dispute flow (front-end only).</p>
+
+          <div class="stack">
+            <button class="btn btn-solid btn-full" id="openModalBtn">Start a Dispute</button>
+            <a class="btn btn-ghost btn-full" href="learn.html">Learn about disputes</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">Start a Dispute (Demo)</h3>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close">✕</button>
+      </div>
+      <form class="modal-body" id="disputeForm">
+        <label class="field">
+          <span>Item</span>
+          <select required>
+            <option value="">Select an item</option>
+            <option>GoldLine Card (Balance)</option>
+            <option>Auto Rate Check (Inquiry)</option>
+            <option>StudentAid Servicer (Status)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Reason</span>
+          <textarea required rows="4" placeholder="Explain what looks incorrect..."></textarea>
+        </label>
+
+        <button class="btn btn-solid btn-full" type="submit">Submit (Demo)</button>
+        <p class="small muted">No data is sent — this is UI only.</p>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom small">
+      © <span id="year"></span> GreenGold Credit.
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
